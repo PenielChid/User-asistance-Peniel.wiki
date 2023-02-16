@@ -24,6 +24,7 @@ This is my documentation
 |Peniel|Chidumaga|
 |Ed|Chidumaga|
 
+![Wise Works Flier](https://github.com/PenielChid/User-asistance-Peniel/blob/1183e376af3aa6c0630be171d2fed4d93b4d9137/Wise%20works%20tutorial%203.jpg)
 
 Kindly contact me:
 [penielsquill@gmail.com](mailto:penielsquill@gmail.com)
