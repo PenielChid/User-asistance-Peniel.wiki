@@ -24,6 +24,13 @@ This is my documentation
 |Peniel|Chidumaga|
 |Ed|Chidumaga|
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=xuXMeFvg8tI"> 
+		<img src="https://img.youtube.com/vi/xuXMeFvg8tI/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
 ![Wise Works Flier](https://github.com/PenielChid/User-asistance-Peniel/blob/1183e376af3aa6c0630be171d2fed4d93b4d9137/Wise%20works%20tutorial%203.jpg)
 
 Kindly contact me:
